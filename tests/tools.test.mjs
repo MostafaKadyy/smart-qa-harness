@@ -37,7 +37,7 @@ before(async () => {
 after(() => { server.closeAllConnections(); server.close(); for (const dir of roots) rmSync(dir, { recursive: true, force: true }); });
 
 function clone(change = {}) {
-  const dir = mkdtempSync(join(tmpdir(), 'smart-qe-'));
+  const dir = mkdtempSync(join(tmpdir(), 'smart-qa-'));
   roots.push(dir);
   for (const sub of ['secrets/actors', 'work', 'knowledge']) mkdirSync(join(dir, sub), { recursive: true });
   const config = {
@@ -355,7 +355,7 @@ test('doctor: a sample actor, a hook git would skip, and a folder of another rep
   assert.match(first.out, /not executable/);
   git(dir, 'update-index', '--chmod=+x', '.githooks/pre-commit');
   assert.doesNotMatch((await run(dir, 'doctor')).out, /not executable|hook/);
-  const outer = mkdtempSync(join(tmpdir(), 'smart-qe-'));
+  const outer = mkdtempSync(join(tmpdir(), 'smart-qa-'));
   roots.push(outer);
   git(outer, 'init', '-q');
   cpSync(dir, join(outer, 'qe'), { recursive: true, filter: (from) => !/[\\/]\.git$/.test(from) });

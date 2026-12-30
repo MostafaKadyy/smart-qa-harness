@@ -1,4 +1,4 @@
-# Smart QE
+# Smart QA
 
 A QA harness for AI agents (Claude Code, Codex and others). It takes a card from your tracker and carries it all the way:
 evidence → plain explanation → reviewed test design → run → one clean retest → cold confirmation → result file and bug draft.
@@ -100,7 +100,7 @@ The method in `qa/` should not need a change. When it does, change it there once
 | [qa/shared/rules.md](qa/shared/rules.md) | the rules, read first by every agent |
 | [qa/shared/](qa/shared/workflow.md) | workflow, case design, brief, screen checks, reporting, backend tools, samples |
 | [qa/api.md](qa/api.md) · [web](qa/web.md) · [android](qa/android.md) · [ios](qa/ios.md) | how to design and run a card on each surface |
-| `.claude/` | the skills `smart-qe` and `setup`, five agents, `/card` and `/start` |
+| `.claude/` | the skills `smart-qa` and `setup`, five agents, `/card` and `/start` |
 | `.agents/`, [AGENTS.md](AGENTS.md) | the same entry for Codex and other agents |
 | `tools/` | `gate` (the one door to the backend), `claims` (who touches what), `live`, `lessons`, `leak`, `doctor` |
 | `tests/` | the tests of those tools |

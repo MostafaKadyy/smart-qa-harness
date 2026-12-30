@@ -12,7 +12,7 @@ This page adds only what is special to Claude. Sessions open at the repo root. W
 - `/start` or «ابدأ»: the QA cycle. `/start prep`, `explore [area]`, `api`, `web`, `android`, `ios` or card ids narrow it
   ([modes](qa/shared/workflow.md#modes)).
 - `/card <CARD>`, or a bare card id: the brief and the reviewed design. Nothing is executed.
-- Any other QA request: the `smart-qe` skill names the `qa/` file to open. Open only the sections the step needs.
+- Any other QA request: the `smart-qa` skill names the `qa/` file to open. Open only the sections the step needs.
 
 ## Agents and models
 

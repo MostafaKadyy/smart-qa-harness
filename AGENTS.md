@@ -1,7 +1,7 @@
 # QA harness for Codex and other agents
 
 Work from the repo root. **Read [qa/shared/rules.md](qa/shared/rules.md) first, in full:** it is the one rule file for every
-assistant. Then follow the router in [.agents/skills/smart-qe/SKILL.md](.agents/skills/smart-qe/SKILL.md).
+assistant. Then follow the router in [.agents/skills/smart-qa/SKILL.md](.agents/skills/smart-qa/SKILL.md).
 
 The limits that hold even before you read it:
 

@@ -1,11 +1,13 @@
 ---
-name: smart-qe
+name: smart-qa
 description: Everything about testing the product on its test environment (API, web, Android, iOS). Finds the right qa/ file for the request. Use when the user sends a bare card id or tracker link, says «ابدأ», "start", «شغل التستات», "test the queue", «جهز بس», "prep only", «اختبر الكارت», «اختبر الباك اند», «اختبر الويب», "run test the APIs", «استكشف», "explore", «اشرح», "review this card", "explain this card", "make test cases for", asks for a result («عايز نتيجة الكارت»), or asks to write a result or a bug («اكتب النتيجة», "write the result", «اعمل الباج», "write the bug").
 ---
 
-# Smart QE (Codex and other agents)
+# Smart QA
 
-A router. Read `qa/shared/rules.md` first, then only the file and sections the request needs. All paths are from the repo root.
+A router. The rules are in `qa/shared/rules.md` (loaded by `CLAUDE.md`; read it first if it is not in your context). Open
+the file the request needs, and only the sections the step needs. A `## ` line inside a code block belongs to a template,
+not to the file. All paths are from the repo root.
 
 | Request | Mode | Open |
 |---|---|---|
@@ -24,8 +26,6 @@ A setup, code, review or status request starts no run. `qe.config.json` with emp
 **Testing a card:** `qa/api.md`, `qa/web.md`, `qa/android.md` or `qa/ios.md`, with `qa/shared/backend.md` for the gate, claims,
 live lines and fixtures, and `qa/shared/screen-checks.md` on web and mobile.
 
-**Roles.** Where a page names an agent (`card-intel`, `card-explainer`, `case-writer`, `case-reviewer`, `card-tester`), give the job to
-a separate session with the file `.claude/agents/<name>.md` as its instructions. The one who reviews a design or confirms a failure
-is never the one who wrote or ran it. No separate session available → say so: the review is open, and no failure is confirmed.
-
-**Setup of a new project:** follow `.claude/skills/setup/SKILL.md`.
+**Agents:** `card-intel` writes the evidence, then `card-explainer` and `case-writer` work side by side, then `case-reviewer`
+reviews. `card-tester` runs a card. A failure that survived its retest goes to a fresh `case-reviewer`. The main session runs
+iOS itself and is the only one that touches the tracker.
