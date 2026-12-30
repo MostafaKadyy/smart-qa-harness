@@ -1,0 +1,44 @@
+# Secrets and sessions (tools/leak.mjs refuses the same ones)
+secrets/
+*.env
+*.env.*
+!*.env.example
+.envrc
+.netrc
+.auth/
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+google-services.json
+GoogleService-Info.plist
+storage-state.json
+storageState.json
+*.har
+
+# What a run leaves behind stays on this machine; lasting facts go to knowledge/
+/work/
+/results/
+/briefs/
+/designs/
+/state/
+/screenshots/
+.playwright-mcp/
+
+# Builds and tools
+*.apk
+*.apks
+*.aab
+*.ipa
+node_modules/
+.claude/settings.local.json
+.DS_Store
+*.log

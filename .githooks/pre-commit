@@ -1,0 +1,5 @@
+#!/bin/sh
+# Refuses a commit that would put a secret or a local file into git (tools/leak.mjs).
+# Turn on for this clone: npm run setup
+command -v node >/dev/null 2>&1 || { echo 'pre-commit needs node on the PATH; nothing was committed.' >&2; exit 1; }
+exec node "$(git rev-parse --show-toplevel)/tools/leak.mjs" --staged

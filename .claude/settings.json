@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(/secrets/**)",
+      "Edit(/secrets/**)",
+      "Edit(/state/receipts/**)",
+      "Edit(/work/**/requests.jsonl)",
+      "Bash(curl:*)",
+      "Bash(wget:*)"
+    ]
+  }
+}

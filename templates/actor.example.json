@@ -1,0 +1,7 @@
+{
+  "actorId": "1234",
+  "token": "the access token of this QA account",
+  "email": "qa.customer@example.com",
+  "password": "the password of this QA account",
+  "note": "verified, has an address. An Admin session also has \"role\": \"admin\""
+}

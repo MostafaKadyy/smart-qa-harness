@@ -1,0 +1,49 @@
+{
+  "project": { "name": "Example Shop", "cardPrefix": ["SHOP", "SHOP_APP"], "lead": "Sam" },
+  "replyLanguage": "Egyptian Arabic",
+  "explainIn": "ar",
+  "languages": ["en", "ar", "fr"],
+  "mainLanguage": "en",
+  "rtlLanguages": ["ar"],
+  "criticalFlows": ["An order is placed and paid", "An order is cancelled and refunded"],
+  "environment": {
+    "name": "Staging",
+    "hosts": [
+      { "host": "staging-api.example.com", "kind": "api", "paths": ["/api/v1/"], "adminPaths": ["/admin/api/v1/"] },
+      { "host": "staging.example.com", "kind": "web" }
+    ],
+    "productionHosts": ["example.com", "www.example.com", "api.example.com"]
+  },
+  "api": {
+    "contract": "knowledge/sources/openapi.json",
+    "tokenHeader": "Authorization",
+    "tokenPrefix": "Bearer ",
+    "languageHeader": "Accept-Language",
+    "idempotencyHeader": "Idempotency-Key",
+    "headers": { "x-client": "qa" },
+    "signer": "adapters/sign.mjs"
+  },
+  "pacing": { "gapMs": 350, "cooldownSeconds": 90, "lockWaitSeconds": 74 },
+  "protectedRecords": [{ "type": "product", "ids": ["1001", "1002"] }],
+  "claims": {
+    "types": ["account", "product", "order", "settings", "browser-identity", "android-device", "ios-device"],
+    "sameAs": { "balance": "account" }
+  },
+  "tracker": {
+    "name": "Jira",
+    "readyStatus": ["Ready for QA", "Resolved"],
+    "bugAs": "linked",
+    "bugType": "Bug",
+    "lists": [
+      { "name": "Backend", "surface": "api" },
+      { "name": "Web", "surface": "web" },
+      { "name": "Android", "surface": "android" },
+      { "name": "iOS", "surface": "ios" }
+    ]
+  },
+  "mobile": {
+    "androidAppId": "com.example.shop.staging",
+    "iosAppId": "com.example.shop.staging",
+    "profiles": [{ "name": "small phone", "size": "1080x1920", "density": 420 }]
+  }
+}

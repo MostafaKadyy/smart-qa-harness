@@ -1,0 +1,38 @@
+{
+  "project": { "name": "", "cardPrefix": "APP", "lead": "QA lead" },
+  "replyLanguage": "Egyptian Arabic",
+  "explainIn": "ar",
+  "languages": ["en", "ar"],
+  "mainLanguage": "en",
+  "rtlLanguages": ["ar"],
+  "criticalFlows": [],
+  "environment": {
+    "name": "Staging",
+    "hosts": [],
+    "productionHosts": []
+  },
+  "api": {
+    "contract": "",
+    "tokenHeader": "Authorization",
+    "tokenPrefix": "Bearer ",
+    "languageHeader": "Accept-Language",
+    "idempotencyHeader": "",
+    "headers": {},
+    "signer": ""
+  },
+  "pacing": { "gapMs": 350, "cooldownSeconds": 90, "lockWaitSeconds": 74 },
+  "protectedRecords": [],
+  "claims": {
+    "types": ["account", "record", "order", "settings", "browser-identity", "android-device", "ios-device"],
+    "sameAs": { "balance": "account" }
+  },
+  "tracker": { "name": "", "readyStatus": "Ready for QA", "lists": [], "bugAs": "comment", "bugType": "Bug" },
+  "mobile": {
+    "androidAppId": "",
+    "iosAppId": "",
+    "profiles": [
+      { "name": "small phone", "size": "1080x1920", "density": 420 },
+      { "name": "large phone", "size": "1320x2868", "density": 480 }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "smart-qe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A QA harness for AI agents: from a tracker card to a reviewed design, a run with evidence and a clear verdict. API, web, Android and iOS.",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "setup": "node tools/doctor.mjs --init",
+    "doctor": "node tools/doctor.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "npm test && npm run doctor && node tools/leak.mjs --all"
+  },
+  "devDependencies": {
+    "@mobilenext/mobile-mcp": "1.0.16",
+    "@playwright/mcp": "0.0.81"
+  }
+}

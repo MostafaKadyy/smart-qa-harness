@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "node",
+      "args": [
+        "node_modules/@playwright/mcp/cli.js",
+        "--browser", "chrome",
+        "--headless",
+        "--isolated",
+        "--secrets", "secrets/browser.env",
+        "--output-dir", "work/screenshots",
+        "--viewport-size", "1440x900",
+        "--timeout-navigation", "45000",
+        "--timeout-action", "10000"
+      ]
+    },
+    "playwright-safari": {
+      "command": "node",
+      "args": [
+        "node_modules/@playwright/mcp/cli.js",
+        "--browser", "webkit",
+        "--headless",
+        "--isolated",
+        "--secrets", "secrets/browser.env",
+        "--output-dir", "work/screenshots",
+        "--viewport-size", "1440x900",
+        "--timeout-navigation", "45000",
+        "--timeout-action", "10000"
+      ]
+    },
+    "mobile": {
+      "command": "node",
+      "args": ["node_modules/@mobilenext/mobile-mcp/lib/index.js"],
+      "env": { "MOBILEMCP_DISABLE_TELEMETRY": "1" }
+    }
+  }
+}
