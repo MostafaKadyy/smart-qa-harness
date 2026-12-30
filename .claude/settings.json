@@ -17,7 +17,11 @@
       "PowerShell(curl *)",
       "PowerShell(curl.exe *)",
       "PowerShell(wget *)",
-      "PowerShell(wget.exe *)"
+      "PowerShell(wget.exe *)",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_run_code_unsafe",
+      "mcp__playwright-safari__browser_evaluate",
+      "mcp__playwright-safari__browser_run_code_unsafe"
     ]
   }
 }
