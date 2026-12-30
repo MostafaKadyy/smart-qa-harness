@@ -2,6 +2,7 @@
   "name": "smart-qe",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "A QA harness for AI agents: from a tracker card to a reviewed design, a run with evidence and a clear verdict. API, web, Android and iOS.",
   "engines": {

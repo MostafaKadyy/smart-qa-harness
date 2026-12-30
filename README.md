@@ -129,7 +129,9 @@ npm run verify
 
 Tests, links and leak check. It is offline and takes a few seconds.
 
-## Credits
+## License and credits
+
+[MIT](LICENSE).
 
 The map's viewer is an adapted copy of the one in [code-graph](https://github.com/jsnavarroc/code-graph) (MIT,
 [license](docs/map/LICENSE-code-graph.txt)).

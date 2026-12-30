@@ -32,8 +32,9 @@ This page adds only what is special to Claude. Sessions open at the repo root. W
 
 - `.mcp.json` starts `playwright` (Chrome), `playwright-safari` (WebKit) and `mobile` (emulator and simulator). They need
   `npm install` and a restart of the session.
-- `.claude/settings.json` blocks `curl`, `wget` and reading `secrets/`: every request goes through
-  [the gate](qa/shared/backend.md#gate).
+- `.claude/settings.json` blocks reading `secrets/` and the usual request commands in Bash and PowerShell (`curl`, `wget`,
+  `Invoke-WebRequest`, `Invoke-RestMethod`). It is a help, not a full barrier: a script can still send a request. The rule
+  stands without it: every request goes through [the gate](qa/shared/backend.md#gate).
 
 ## Changing the harness
 
