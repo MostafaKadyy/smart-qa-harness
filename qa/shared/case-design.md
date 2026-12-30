@@ -61,6 +61,10 @@ The title ends in `(fast)` or `(full coverage)`; the reviewer uses it to pick th
 
 ### Rules at either depth
 
+**Lessons first.** Before you write a case, on any surface, search the [lessons](backend.md#lessons) of earlier cards for this
+card's screens, routes and feature words: `node tools/lessons.mjs search "<words>"`. Let a match shape the steps, the fixture or
+the timing of a case, and name the lesson in that case. It is never an expected result, and it adds no case to a FAST design.
+
 **Two fixed cases on every card**, because that is where real defects are found:
 
 1. **A blocked role or guest.** The card's main write or read, sent by someone who may not do it: a
@@ -163,6 +167,7 @@ visual and skeleton cell, the limits) are under [Depth](#rules-at-either-depth).
    for the feature, its routes or screens, the fixtures that cannot be built) and the "Shared API
    contract" rows near the top. API only: find each route in the API contract
    file that `qe.config.json` names (`api.contract`).
+3. The matching [lessons](#rules-at-either-depth).
 
 Do not read earlier designs, other cards or the developer references under `knowledge/sources/`.
 
@@ -229,6 +234,7 @@ reason, and every expected result is written somewhere you can point to.
    for.
 3. The [risk list](#risk-list).
 4. Every earlier design and result of this card (the surface file says where they live).
+5. The matching [lessons](#rules-at-either-depth).
 
 **On a retest, keep the earlier cases.** The new design of a card that was designed or tested before
 contains what was tested before:

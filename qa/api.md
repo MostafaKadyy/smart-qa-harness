@@ -81,7 +81,6 @@ Full coverage reads these too:
 
 - **Earlier work on this card**: `designs/<CARD>.api.md` and `results/<CARD>.api.md` (case
   table, not-executed cases, developer questions). Never overwrite an earlier design unless the task says so.
-- **Lessons**: `node tools/lessons.mjs search "<route or words>"`.
 - **Developer module references** (`knowledge/sources/`): grep them for the card's routes and nouns. Context
   only: never an expected source on their own, never a reason for FAIL.
 

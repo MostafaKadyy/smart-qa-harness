@@ -198,7 +198,7 @@ Traps earlier cards hit, kept in `knowledge/LESSONS.md`. The search is local and
 node tools/lessons.mjs search "<words or a route>" [--limit 10] [--all]
 ```
 
-- Search before you design an API card and before you run a route you do not know. Try other words, a route, an error key.
+- Search before you design a card, on any surface, and before you run a route you do not know. Try other words, a route, an error key.
 - Superseded lessons are hidden; `--all` shows them.
 - A lesson is context, never an expected result.
 - A trap worth remembering goes in `knowledge/LESSONS.md`, dated, with its route or screen and the card it came from. A
